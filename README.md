@@ -21,6 +21,25 @@ O 99BKP é uma solução comercial de gerenciamento de backups e organização d
 
 Os recursos podem variar de acordo com a versão e as configurações do ambiente.
 
+## Conheça as telas do 99BKP
+
+Capturas das interfaces em ambiente demonstrativo, com informações fictícias. Os ícones de dependências externas podem ter representação local durante a demonstração.
+
+### 1. Painel de sistemas
+![Painel de sistemas do 99BKP](imagens/painel.png)
+
+### 2. Histórico de backups
+![Histórico de backups do 99BKP](imagens/backups.png)
+
+### 3. Explorador de arquivos
+![Explorador de arquivos do 99BKP](imagens/explorador.png)
+
+### 4. Gestão de domínios
+![Gestão de domínios do 99BKP](imagens/dominios.png)
+
+### 5. Configuração de conexões
+![Configuração de conexões do 99BKP](imagens/conexao.png)
+
 ## Documentação
 
 - [Guia de primeiros passos](docs/primeiros-passos.md)
